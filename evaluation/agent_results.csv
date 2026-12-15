@@ -1,0 +1,81 @@
+group,profile,expected,first_job,top_ok,question_ok,gap_ok,steps,searches,questions,rejected,model,seconds,answer,trace
+tuned,ICU nurse with 3 years of ventilator experience,job1,job1,True,True,True,3,1,0,0,gemini-3.5-flash-lite,7.2,"Registered Nurse - ICU (Berlin) | shown: Care for critically ill patients <- ""ICU nurse""; monitor ventilators <- ""ventilator experience""; 2+ years ICU experience <- ""3 years of ventilator experience"" | not shown: German B2","🔍 Searched “ICU ventilator” [nursing]: 5 jobs
+📋 Read the requirements of Registered Nurse - ICU
+📋 Read the requirements of Registered Nurse - Neonatal ICU
+✅ Submitted 1 match(es), all checks passed"
+tuned,"Emergency nurse, I triage walk-in patients every day",job11,job11,True,True,True,5,3,0,0,gemini-3.5-flash-lite,9.7,"Registered Nurse - Emergency Department (Hamburg) | shown: Triage walk-in patients <- ""triage walk-in patients"" | not shown: trauma resuscitation; rapid assessment; ACLS certification required","🔍 Searched “triage” [emergency]: 1 jobs
+🔍 Searched “nurse” [emergency]: 1 jobs
+🔍 Searched “emergency nurse triage”: 5 jobs
+📋 Read the requirements of Registered Nurse - Emergency Department
+✅ Submitted 1 match(es), all checks passed"
+tuned,Nurse who visits patients at home to change wound dressings,job16,job16,True,True,True,3,1,0,0,gemini-3.1-flash-lite,5.5,"Home Care Nurse (Leipzig) | shown: Visit patients at home <- ""Nurse who visits patients at home""; wound dressing changes <- ""change wound dressings"" | not shown: injections; driving license required","🔍 Searched “wound dressing home visit nurse” [nursing]: 5 jobs
+📋 Read the requirements of Home Care Nurse
+📋 Read the requirements of Elderly Care Nurse
+✅ Submitted 1 match(es), all checks passed"
+tuned,"Physiotherapist for stroke patients, balance and gait training",job20,job20,True,True,True,4,2,0,0,gemini-3.5-flash-lite,8.5,"Physiotherapist - Neurological Rehab (Berlin) | shown: Stroke and Parkinson's rehabilitation <- ""Physiotherapist for stroke patients""; balance and gait training <- ""balance and gait training"" | not shown: inpatient rehab center","🔍 Searched “physiotherapist stroke balance gait training” [therapy]: 5 jobs
+📋 Read the requirements of Physiotherapist - Neurological Rehab
+📋 Read the requirements of Physiotherapist
+🔍 Searched “neurological rehabilitation physiotherapist” [therapy]: 5 jobs
+✅ Submitted 1 match(es), all checks passed"
+tuned,Pharmacist who checks drug interactions on hospital wards and advises doctors,job33,job33,True,True,,3,1,0,0,gemini-3.5-flash-lite,7.1,"Clinical Pharmacist (Hamburg) | shown: drug interaction checks <- ""drug interactions on hospital wards""; dosing advice for doctors <- ""advises doctors"" | not shown: Hospital ward rounds","🔍 Searched “drug interactions hospital ward advisor” [pharmacy]: 3 jobs
+📋 Read the requirements of Clinical Pharmacist
+📋 Read the requirements of Pharmacist
+📋 Read the requirements of Community Pharmacist
+✅ Submitted 1 match(es), all checks passed"
+tuned,Doctor who does skin cancer screening,job28,job28,True,True,,3,1,0,0,gemini-3.5-flash-lite,6.7,"Dermatologist (Stuttgart) | shown: skin cancer screening <- ""skin cancer screening"" | not shown: Skin disease diagnosis; outpatient practice","🔍 Searched “skin cancer screening dermatologist” [physician]: 5 jobs
+📋 Read the requirements of Dermatologist
+📋 Read the requirements of General Practitioner
+✅ Submitted 1 match(es), all checks passed"
+tuned,Therapist for swallowing and speech problems,job21,job21,True,True,,3,1,0,0,gemini-3.5-flash-lite,5.1,"Speech Therapist (Dresden) | shown: Treat speech and swallowing disorders in children and adults <- ""Therapist for swallowing and speech problems"" | not shown: language development","🔍 Searched “speech therapy swallowing” [therapy]: 5 jobs
+📋 Read the requirements of Speech Therapist
+✅ Submitted 1 match(es), all checks passed"
+tuned,"Physiotherapist, only looking for work in Berlin",job20,job20,True,,True,3,1,0,0,gemini-3.5-flash-lite,4.5,Physiotherapist - Neurological Rehab (Berlin) | shown:  | not shown: Stroke and Parkinson's rehabilitation; balance and gait training; inpatient rehab center,"🔍 Searched “physiotherapist” [Berlin]: 5 jobs
+📋 Read the requirements of Physiotherapist - Neurological Rehab
+✅ Submitted 1 match(es), all checks passed"
+tuned,"Entry-level hospital helper, no degree",job40,job40,True,,,5,2,1,0,gemini-3.5-flash-lite,9.4,"Nursing Assistant - Hospital (Leipzig) | shown: entry-level <- ""entry-level""; no degree required <- ""no degree""; Help nurses with patient hygiene <- ""hospital helper""; mobility and feeding <- ""hospital helper"" | not shown: ","❓ Asked the candidate: What city or region in Germany are you looking to work in, and do you have any specific tasks in mind?
+💬 Candidate: (skipped the question)
+🔍 Searched “hospital helper”: 5 jobs
+🔍 Searched “helper” [support]: 2 jobs
+📋 Read the requirements of Nursing Assistant - Hospital
+✅ Submitted 1 match(es), all checks passed"
+tuned,I want a job in healthcare,job39,job39,True,True,True,4,1,1,0,gemini-3.5-flash-lite,10.4,"Dental Hygienist (Stuttgart) | shown: Teeth cleaning <- ""I clean teeth""; oral health education <- ""teach oral health"" | not shown: dental X-rays; dental practice","❓ Asked the candidate: What specific healthcare profession or role are you looking for?
+💬 Candidate: I am a dental hygienist, I clean teeth and teach oral health
+🔍 Searched “dental hygienist” [dental]: 1 jobs
+📋 Read the requirements of Dental Hygienist
+✅ Submitted 1 match(es), all checks passed"
+tuned,"Need a job, please help",job36,job36,True,True,True,4,1,1,0,gemini-3.5-flash-lite,6.3,"Medical Coder (Remote Germany) | shown: Assign billing codes to diagnoses <- ""I assign ICD-10 billing codes to diagnoses""; ICD-10 <- ""I assign ICD-10 billing codes to diagnoses"" | not shown: documentation review","❓ Asked the candidate: What kind of healthcare role or profession are you looking for?
+💬 Candidate: I assign ICD-10 billing codes to diagnoses
+🔍 Searched “ICD-10 billing coding” [admin]: 2 jobs
+📋 Read the requirements of Medical Coder
+📋 Read the requirements of Healthcare Administrator
+✅ Submitted 1 match(es), all checks passed"
+tuned,Software developer with 5 years of Java,none,none,True,,,4,3,0,0,gemini-3.5-flash-lite,5.6,,"🔍 Searched “software developer java”: 5 jobs
+🔍 Searched “developer”: 5 jobs
+🔍 Searched “Java”: 5 jobs
+✅ Submitted 0 match(es), all checks passed"
+fresh,Surgeon with laparoscopy experience,job27,job27,True,True,True,3,1,0,0,gemini-3.5-flash-lite,4.9,"General Surgeon (Munich) | shown: laparoscopy <- ""laparoscopy"" | not shown: Abdominal surgery; on-call duty; surgical board certification","🔍 Searched “surgeon laparoscopy” [physician]: 5 jobs
+📋 Read the requirements of General Surgeon
+✅ Submitted 1 match(es), all checks passed"
+fresh,I perform ultrasound exams on pregnant women,job30,job30,True,True,True,4,2,0,0,gemini-3.5-flash-lite,11.7,"Ultrasound Sonographer (Leipzig) | shown: Perform ultrasound exams <- ""I perform ultrasound exams on pregnant women"" | not shown: obstetric and abdominal scans; image documentation","🔍 Searched “ultrasound pregnant women”: 5 jobs
+📋 Read the requirements of Ultrasound Sonographer
+📋 Read the requirements of Radiology Technician
+🔍 Searched “ultrasound obstetric” [diagnostics]: 4 jobs
+✅ Submitted 1 match(es), all checks passed"
+fresh,Nurse looking after premature babies in incubators,job13,job13,True,True,True,3,1,0,0,gemini-3.5-flash-lite,4.2,"Registered Nurse - Neonatal ICU (Berlin) | shown: Care for premature newborns <- ""Nurse looking after premature babies in incubators""; incubators <- ""Nurse looking after premature babies in incubators""; neonatal experience <- ""Nurse looking after premature babies in incubators"" | not shown: feeding support; parent guidance","🔍 Searched “premature babies incubators neonatal NICU” [nursing]: 5 jobs
+📋 Read the requirements of Registered Nurse - Neonatal ICU
+📋 Read the requirements of Registered Nurse - ICU
+📋 Read the requirements of Pediatric Nurse
+✅ Submitted 1 match(es), all checks passed"
+fresh,Lab scientist who cultures samples and tests antibiotic resistance,job31,job31,True,True,,3,1,0,0,gemini-3.5-flash-lite,5.3,"Microbiology Laboratory Scientist (Frankfurt) | shown: Culture samples <- ""cultures samples""; antibiotic resistance testing <- ""tests antibiotic resistance""; identify pathogens <- ""Lab scientist"" | not shown: ","🔍 Searched “lab scientist culture samples antibiotic resistance”: 5 jobs
+📋 Read the requirements of Microbiology Laboratory Scientist
+📋 Read the requirements of Medical Lab Technologist
+✅ Submitted 1 match(es), all checks passed"
+fresh,Nurse giving chemotherapy to cancer patients,job15,job15,True,True,,3,1,0,0,gemini-3.5-flash-lite,3.6,"Registered Nurse - Oncology (Cologne) | shown: Administer chemotherapy <- ""Nurse giving chemotherapy to cancer patients"" | not shown: manage treatment side effects; emotional support for cancer patients","🔍 Searched “chemotherapy nurse cancer”: 5 jobs
+📋 Read the requirements of Registered Nurse - Oncology
+✅ Submitted 1 match(es), all checks passed"
+fresh,"Hello, what can you do for me?",job38,job38,True,True,True,5,2,1,0,gemini-3.1-flash-lite,9.8,"Paramedic (Berlin) | shown: Ambulance emergency response <- ""I am a paramedic working on an ambulance""; patient stabilization <- ""I am a paramedic working on an ambulance""; transport <- ""I am a paramedic working on an ambulance"" | not shown: driving license","❓ Asked the candidate: What kind of healthcare role or profession are you looking for, and what are your key skills?
+💬 Candidate: I am a paramedic working on an ambulance
+🔍 Searched “paramedic ambulance” [emergency]: 1 jobs
+🔍 Searched “Notfallsanitäter” [emergency]: 1 jobs
+📋 Read the requirements of Paramedic
+✅ Submitted 1 match(es), all checks passed"

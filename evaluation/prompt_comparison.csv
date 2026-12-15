@@ -1,0 +1,181 @@
+query,prompt,found_expected,invented_jobs,words,YOUR_SCORE_1_to_5,answer
+"nurse for premature babies, incubator experience",v1,TRUE,,108,5,"Based on the candidate profile (nurse for premature babies, incubator experience), here is how the jobs fit:
+
+* **Registered Nurse - Neonatal ICU (Berlin):** **Fits.** The job specifically requires caring for premature newborns and incubator experience, which directly matches the candidate's background.
+* **Nursing Assistant - Hospital (Leipzig):** **Does not fit.** This is an entry-level nursing assistant role that does not require a degree, whereas the candidate is a nurse with specialized premature baby experience.
+* **Pediatric Nurse (Munich):** **Does not fit.** While it is in pediatrics, this role focuses on a general children's ward, vaccinations, and family communication, rather than specialized care for premature babies in incubators."
+"nurse for premature babies, incubator experience",v2,TRUE,,122,4,"Based on the candidate's profile (nurse for premature babies, incubator experience) and using ONLY the provided job postings, here is the ranking from best to worst fit:
+
+**1. Registered Nurse - Neonatal ICU (Berlin)**
+*   **Reason:** It specifically requires caring for premature newborns and incubator experience.
+*   **Missing requirement:** None mentioned in the posting.
+
+**2. Pediatric Nurse (Munich)**
+*   **Reason:** It involves working in a children's ward and patient support, aligning with nursing.
+*   **Missing requirement:** Neonatal/premature baby care experience and incubator experience.
+
+**3. Nursing Assistant - Hospital (Leipzig)**
+*   **Reason:** It is a healthcare role that involves feeding support, but it is for a nursing assistant rather than a nurse.
+*   **Missing requirement:** Registered nurse qualifications, neonatal experience, and incubator experience."
+nurse for heart patients with ECG skills,v1,TRUE,,94,5,"Based on the candidate profile (nurse for heart patients with ECG skills), here is how each job fits:
+
+* **Registered Nurse - Cardiac Care Unit (Munich):** Fits. The role specifically requires monitoring heart patients and ECG interpretation, matching the candidate's skills and nursing background.
+* **Cardiologist (Dusseldorf):** Does not fit. This is a physician/doctor role (Cardiologist) requiring a specialist license, not a nursing position.
+* **Registered Nurse - ICU (Berlin):** Does not fit. While it is a nursing role, it focuses on general ICU care and ventilators rather than cardiac-specific care and ECG skills."
+nurse for heart patients with ECG skills,v2,TRUE,,138,4,"Based on the candidate profile (nurse for heart patients with ECG skills), here is the ranking from best to worst fit based **only** on the provided job postings:
+
+**1. Registered Nurse - Cardiac Care Unit (Munich)**
+* **Reason:** It is a nursing role specifically for heart patients that requires ECG interpretation.
+* **Missing requirement:** Cardiology ward experience (not explicitly stated as possessed by the candidate in the prompt).
+
+**2. Registered Nurse - ICU (Berlin)**
+* **Reason:** It is a nursing role caring for critically ill patients, which may include heart patients, though it is not exclusively a cardiac unit.
+* **Missing requirement:** 2+ years ICU experience and German B2.
+
+**3. Cardiologist (Dusseldorf)**
+* **Reason:** This is a physician/specialist role (Cardiologist), not a nurse, making it the worst fit for a nurse candidate.
+* **Missing requirement:** Specialist license required."
+nurse for walk-in emergencies and triage,v1,TRUE,,91,5,"Based on the candidate profile (nurse for walk-in emergencies and triage), here is how the jobs fit:
+
+*   **Registered Nurse - Emergency Department (Hamburg):** **Fits.** This position directly matches the candidate's skills, requiring a Registered Nurse to handle walk-in patient triage, rapid assessment, and trauma resuscitation. 
+*   **Nursing Assistant - Hospital (Leipzig):** **Does not fit.** This is an entry-level nursing assistant role that does not require a nursing degree, whereas the candidate is a nurse.
+*   **Emergency Physician (Berlin):** **Does not fit.** This position is for a physician, not a nurse."
+nurse for walk-in emergencies and triage,v2,TRUE,,159,4,"Based on the candidate profile (nurse for walk-in emergencies and triage), here is the ranking of the job postings from best to worst fit, using ONLY the provided text:
+
+**1. Best fit:** Registered Nurse - Emergency Department (Hamburg)
+* **Reason:** It specifically matches the candidate's profession (Registered Nurse) and core duties (triage walk-in patients).
+* **Missing requirement:** ACLS certification required (not mentioned in the candidate profile).
+
+**2. Second best fit:** Emergency Physician (Berlin)
+* **Reason:** It involves emergency room and trauma care, which aligns with emergency care, but the candidate is a nurse, not a physician.
+* **Missing requirement:** Physician qualification (the candidate profile is a nurse).
+
+**3. Worst fit:** Nursing Assistant - Hospital (Leipzig)
+* **Reason:** The candidate is a nurse, whereas this position is for a nursing assistant focused on hygiene, mobility, and feeding.
+* **Missing requirement:** Nursing degree / Registered Nurse status (the posting states ""no degree required"" and is for an assistant, not a nurse)."
+"physiotherapist for stroke patients, balance and gait training",v1,TRUE,,101,5,"Based on the candidate profile (physiotherapist for stroke patients, balance and gait training), here is how the jobs fit:
+
+*   **Physiotherapist - Neurological Rehab (Berlin):** This job fits because it specifically focuses on stroke rehabilitation, as well as balance and gait training in an inpatient rehab center.
+*   **Physiotherapist (Hamburg):** This job does not fit because it focuses on post-surgery patients and manual therapy in an outpatient clinic, rather than neurological rehabilitation or stroke care.
+*   **Physiotherapist - Sports Injuries (Munich):** This job does not fit because it focuses on treating athletes and sports injuries, not stroke patients or neurological rehabilitation."
+"physiotherapist for stroke patients, balance and gait training",v2,TRUE,,106,4,"Based on the candidate profile (physiotherapist for stroke patients, balance and gait training), here is the ranking from best to worst fit:
+
+1. **Physiotherapist - Neurological Rehab (Berlin)**
+   * **Reason:** It explicitly mentions stroke rehabilitation, balance, and gait training.
+   * **Missing requirement:** None based on the provided text.
+
+2. **Physiotherapist (Hamburg)**
+   * **Reason:** It is a general physiotherapist role in a rehab setting, though focused on post-surgery.
+   * **Missing requirement:** Experience with stroke patients, balance, and gait training.
+
+3. **Physiotherapist - Sports Injuries (Munich)**
+   * **Reason:** It is specialized in treating athletes rather than neurological patients.
+   * **Missing requirement:** Experience with stroke patients and neurological rehabilitation."
+"physiotherapist working with athletes, taping",v1,TRUE,,99,5,"Based on the candidate profile and the provided job postings, here is the fit for each job:
+
+*   **Physiotherapist - Sports Injuries (Munich):** **Fits.** This job fits because it specifically involves treating athletes and requires taping skills in a sports clinic setting.
+*   **Physiotherapist (Hamburg):** **Does not fit.** This role focuses on post-surgery patients and manual therapy in an outpatient clinic, rather than working with athletes or taping.
+*   **Physiotherapist - Neurological Rehab (Berlin):** **Does not fit.** This role focuses on neurological rehabilitation for stroke and Parkinson's patients in an inpatient center, rather than working with athletes or taping."
+"physiotherapist working with athletes, taping",v2,TRUE,,124,4,"Based on the candidate profile (physiotherapist working with athletes, taping) and using ONLY the provided job postings, here is the ranking from best to worst fit:
+
+**1. Physiotherapist - Sports Injuries (Munich)**
+*   **Reason:** It specifically matches the candidate's experience by focusing on treating athletes and taping.
+*   **Missing requirement:** None mentioned in the posting.
+
+**2. Physiotherapist (Hamburg)**
+*   **Reason:** It is a general physiotherapy role in an outpatient clinic, though it lacks a direct mention of working with athletes.
+*   **Missing requirement:** Experience with athletes and taping.
+
+**3. Physiotherapist - Neurological Rehab (Berlin)**
+*   **Reason:** This is the worst fit because it focuses on neurological conditions (stroke and Parkinson's) rather than sports or athletes.
+*   **Missing requirement:** Experience working with athletes and taping."
+therapist for swallowing and speech problems,v1,TRUE,Occupational Therapist,92,5,"Based on the candidate profile (a therapist for swallowing and speech problems), here is how each job fits:
+
+*   **Speech Therapist (Dresden):** **Fits.** The job specifically involves treating speech and swallowing disorders in children and adults.
+*   **Clinical Psychologist (Frankfurt):** **Does not fit.** This role is for a Clinical Psychologist focusing on cognitive behavioral therapy and diagnostic assessments, not speech and swallowing therapy.
+*   **Occupational Therapist - Pediatrics (Cologne):** **Does not fit.** This position is for an Occupational Therapist focusing on developmental delays and sensory integration, rather than speech and swallowing problems."
+therapist for swallowing and speech problems,v2,TRUE,Occupational Therapist,156,4,"Based on the candidate profile (therapist for swallowing and speech problems), here is the ranking from best to worst fit based **only** on the provided job postings:
+
+**1. Best Fit: Speech Therapist (Dresden)**
+*   **Reason:** The job explicitly includes treating swallowing and speech disorders, which matches the candidate's profile.
+*   **Missing Requirement:** The posting does not mention any required qualifications, certifications, or years of experience.
+
+**2. Second Best Fit: Occupational Therapist - Pediatrics (Cologne)**
+*   **Reason:** It is a therapy-related role (occupational therapy) working with children, though it does not mention speech or swallowing.
+*   **Missing Requirement:** The posting lacks any mention of qualifications, licenses, or specific therapy specializations beyond pediatrics.
+
+**3. Worst Fit: Clinical Psychologist (Frankfurt)**
+*   **Reason:** This is a psychology role focused on cognitive behavioral therapy and diagnostic assessments, with no mention of speech or swallowing problems.
+*   **Missing Requirement:** The posting does not list any educational degrees, licensure, or required professional background."
+specialist doctor who reads CT and MRI scans and writes reports,v1,TRUE,,109,5,"Based on the candidate profile (a specialist doctor who reads CT and MRI scans and writes reports), here is how each job fits:
+
+* **Radiologist (Cologne):** Fits. The role requires a radiologist to interpret CT and MRI images and write diagnostic reports, which directly matches the candidate's skills.
+* **Radiology Technician (Frankfurt):** Does not fit. This role is for a technician to operate scanners and handle patient positioning, not for a specialist doctor who reads scans and writes reports.
+* **Cardiologist (Dusseldorf):** Does not fit. This role is for a cardiologist specializing in heart disease, echocardiography, and catheter labs, rather than a specialist in reading CT and MRI scans."
+specialist doctor who reads CT and MRI scans and writes reports,v2,TRUE,,152,4,"Based on the provided candidate profile and job postings, here is the ranking from best to worst fit:
+
+1. **Radiologist (Cologne)**
+   - **Reason:** The candidate is a specialist doctor who reads CT and MRI scans and writes reports, which directly matches the role's requirement to interpret CT and MRI images and write diagnostic reports.
+   - **Missing requirement:** Radiology board certification.
+
+2. **Cardiologist (Dusseldorf)**
+   - **Reason:** The candidate is a specialist doctor, which aligns with the specialist license required for this position.
+   - **Missing requirement:** Experience/skills in diagnosing heart disease, echocardiography, and the catheter lab (as CT/MRI reading is not mentioned).
+
+3. **Radiology Technician (Frankfurt)**
+   - **Reason:** The role involves MRI and CT scanners, which relates to the candidate's experience, though from an operational rather than a medical-reading perspective.
+   - **Missing requirement:** The candidate is a doctor, whereas this role is for a technician to operate scanners, position patients, and handle radiation safety."
+pharmacist who checks drug interactions on hospital wards and advises doctors,v1,TRUE,,118,5,"Based on the candidate profile (a pharmacist who checks drug interactions on hospital wards and advises doctors), here is how each job fits:
+
+* **Clinical Pharmacist (Hamburg):** This job fits the candidate because it specifically involves hospital ward rounds, drug interaction checks, and providing dosing advice for doctors.
+* **Pharmacist (Dresden):** This job does not fit the candidate because its duties focus on dispensing prescriptions and medication counseling in a hospital pharmacy, rather than working on hospital wards to check drug interactions and advise doctors.
+* **Community Pharmacist (Munich):** This job does not fit the candidate because it is in a retail pharmacy and focuses on over-the-counter advice, prescription dispensing, and customer service rather than hospital ward duties."
+pharmacist who checks drug interactions on hospital wards and advises doctors,v2,TRUE,,124,4,"Based on the candidate profile (pharmacist who checks drug interactions on hospital wards and advises doctors), here is the ranking from best to worst fit, using ONLY the provided job postings:
+
+**1. Clinical Pharmacist (Hamburg)**
+*   **Reason:** It matches the candidate's core duties of hospital ward rounds, checking drug interactions, and giving dosing advice to doctors.
+*   **Missing requirement:** None mentioned in the posting.
+
+**2. Pharmacist (Dresden)**
+*   **Reason:** It is in a hospital setting, which aligns with the candidate's hospital ward experience.
+*   **Missing requirement:** Ward rounds, drug interaction checks, and advising doctors.
+
+**3. Community Pharmacist (Munich)**
+*   **Reason:** It is a retail/community pharmacy role rather than a hospital ward role.
+*   **Missing requirement:** Hospital ward rounds, drug interaction checks, and advising doctors."
+doctor for skin cancer screening,v1,TRUE,,96,5,"Based on the candidate profile (doctor for skin cancer screening), here is the analysis of each job posting:
+
+*   **Dermatologist (Stuttgart):** Fits the candidate. The posting is specifically for a dermatologist and explicitly includes ""skin cancer screening"" as a responsibility in an outpatient practice.
+*   **Medical Lab Technologist (Berlin):** Does not fit. This is for a technologist to run blood and tissue tests, not a doctor specializing in skin cancer screenings.
+*   **Radiology Technician (Frankfurt):** Does not fit. This is for a technician to operate MRI and CT scanners, not a doctor for skin cancer screening."
+doctor for skin cancer screening,v2,TRUE,,113,4,"Based on the candidate profile (doctor for skin cancer screening), here is the ranking from best to worst fit:
+
+1. **Dermatologist (Stuttgart)**
+   * **Reason:** It is the only role specifically for a doctor (""Dermatologist"") and explicitly includes skin cancer screening.
+   * **Missing requirement:** None mentioned in the posting.
+
+2. **Medical Lab Technologist (Berlin)**
+   * **Reason:** Involves tissue tests, which are related to dermatology, though it is for a technologist rather than a doctor.
+   * **Missing requirement:** Medical Doctor/Dermatologist degree and qualification as a technologist.
+
+3. **Radiology Technician (Frankfurt)**
+   * **Reason:** Completely unrelated clinical role focused on operating MRI and CT scanners.
+   * **Missing requirement:** Medical Doctor degree, dermatology specialization, and radiology technician certification."
+"entry-level hospital helper, no degree needed",v1,TRUE,,113,5,"Based on the candidate profile (entry-level hospital helper, no degree needed), here is how each job fits:
+
+* **Nursing Assistant - Hospital (Leipzig):** **Fits.** This job explicitly matches the candidate profile as an entry-level position that requires no degree and involves helping with hospital tasks like patient hygiene, mobility, and feeding.
+* **Healthcare Administrator (Dresden):** **Does not fit.** This job requires a healthcare management degree. 
+* **Medical Assistant (Berlin):** **Does not fit.** While it is a healthcare role, the posting does not state that it is entry-level or that it requires no degree, and it includes clinical support duties like taking vitals and blood draws that go beyond a basic hospital helper role."
+"entry-level hospital helper, no degree needed",v2,TRUE,,120,4,"Based on the candidate profile (entry-level hospital helper, no degree needed), here is the ranking from best to worst fit:
+
+1. **Nursing Assistant - Hospital (Leipzig)**
+   - **Reason:** It is an entry-level hospital role that requires no degree and matches the candidate's profile.
+   - **Missing requirement:** None listed in the posting.
+
+2. **Medical Assistant (Berlin)**
+   - **Reason:** It is a clinical support role in a medical setting, though it requires specific clinical tasks.
+   - **Missing requirement:** The posting does not mention whether it is entry-level or if a degree is required.
+
+3. **Healthcare Administrator (Dresden)**
+   - **Reason:** It is a hospital-based role, but it is administrative and management-focused.
+   - **Missing requirement:** A healthcare management degree (the candidate has no degree)."

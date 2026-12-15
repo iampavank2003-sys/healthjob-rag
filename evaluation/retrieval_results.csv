@@ -1,0 +1,36 @@
+query,expected,top_result,top1_hit,top3_hit
+nurse experienced with critically ill patients and life support machines,job1,job1,yes,yes
+intensive care nurse who speaks German,job1,job1,yes,yes
+nurse who enjoys working with kids and giving vaccines,job2,job2,yes,yes
+children's hospital nurse with pediatric certificate,job2,job2,yes,yes
+therapist helping people recover after knee or hip surgery,job3,job3,yes,yes
+physio with manual therapy skills for an outpatient clinic,job3,job3,yes,yes
+licensed doctor for family practice and long-term illnesses,job4,job4,yes,yes
+MD who wants to run primary care and diagnose patients,job4,job4,yes,yes
+technician experienced with MRI and CT scans,job5,job5,yes,yes
+radiographer who knows radiation safety,job5,job5,yes,yes
+laboratory scientist who analyzes blood samples,job6,job6,yes,yes
+medical technologist with lab quality control experience,job6,job6,yes,yes
+nurse with dementia care experience for a nursing home,job7,job7,yes,yes
+caregiver nurse for old people managing medications,job7,job7,yes,yes
+therapist who helps patients return to daily activities after injury,job8,job8,yes,yes
+hand therapy specialist in a hospital,job8,job8,yes,yes
+doctor specialising in anesthesia and pain control during operations,job9,job9,yes,yes
+board certified anesthetist,job9,job9,yes,yes
+pharmacist who counsels patients on medicines in a hospital,job10,job10,yes,yes
+someone who dispenses prescriptions,job10,job10,yes,yes
+"nurse for premature babies, incubator experience",job13,job13,yes,yes
+nurse for heart patients with ECG skills,job12,job12,yes,yes
+nurse for walk-in emergencies and triage,job11,job11,yes,yes
+nurse who administers chemotherapy and supports cancer patients,job15,job15,yes,yes
+nurse who visits patients at home to change wound dressings,job16,job16,yes,yes
+nurse experienced with dialysis machines,job18,job18,yes,yes
+psychiatric nurse good at calming agitated patients,job17,job17,yes,yes
+"physiotherapist for stroke patients, balance and gait training",job20,job20,yes,yes
+"physiotherapist working with athletes, taping",job19,job19,yes,yes
+therapist for swallowing and speech problems,job21,job21,yes,yes
+therapist for children with developmental delays and sensory issues,job22,job22,yes,yes
+specialist doctor who reads CT and MRI scans and writes reports,job29,job29,yes,yes
+pharmacist who checks drug interactions on hospital wards and advises doctors,job33,job33,yes,yes
+doctor for skin cancer screening,job28,job28,yes,yes
+"entry-level hospital helper, no degree needed",job40,job40,yes,yes
